@@ -1,5 +1,8 @@
--- Run once in a Snowsight SQL worksheet using SYSADMIN or equivalent privileges.
+-- In Snowsight Workspaces, run the whole file (Command+Shift+Return on macOS).
+-- Run the first three statements to create and check the database by itself.
 USE ROLE SYSADMIN;
+CREATE DATABASE IF NOT EXISTS SNOWPRO_C03;
+SHOW DATABASES STARTS WITH 'SNOWPRO_C03';
 
 CREATE WAREHOUSE IF NOT EXISTS SNOWPRO_C03_WH
     WAREHOUSE_SIZE = 'XSMALL'
@@ -7,7 +10,6 @@ CREATE WAREHOUSE IF NOT EXISTS SNOWPRO_C03_WH
     AUTO_RESUME = TRUE
     INITIALLY_SUSPENDED = TRUE;
 
-CREATE DATABASE IF NOT EXISTS SNOWPRO_C03;
 USE DATABASE SNOWPRO_C03;
 USE SCHEMA PUBLIC;
 USE WAREHOUSE SNOWPRO_C03_WH;

@@ -1,8 +1,12 @@
 # Snowflake trial labs
 
-Open a SQL file in Snowsight **Workspaces**, or paste it into a SQL worksheet. Run Lab 01 first. For the other labs, run a few statements at a time so you can see what changed. Lab 02 uses `SYSADMIN` and `SECURITYADMIN` to set up a dedicated study role. Use a fresh worksheet or session for the role, cache, and recovery exercises.
+Open [Lab 01](01_setup.sql) in Snowsight **Workspaces** and use **Run All** (`⌘⇧↵` on macOS) to create the study database and warehouse. For the other labs, run a few statements at a time so you can see what changed. Lab 02 uses `SYSADMIN` and `SECURITYADMIN` to set up a dedicated study role. Use a fresh SQL file or session for the role, cache, and recovery exercises.
 
-The setup creates `SNOWPRO_C03`, an X-Small warehouse with a two-minute idle auto-suspend, and a reader role for Lab 02. Check the trial balance in Snowsight and suspend the study warehouse after you finish a session. Save results and notes locally before the trial ends. [Trial accounts](https://docs.snowflake.com/en/user-guide/admin-trial-account) · [Warehouse settings](https://docs.snowflake.com/en/user-guide/warehouses-considerations)
+Lab 01 creates `SNOWPRO_C03` first, then an X-Small warehouse with a two-minute idle auto-suspend. Check the trial balance in Snowsight and suspend the study warehouse after you finish a session. Save results and notes locally before the trial ends. [Run All shortcut](https://docs.snowflake.com/en/user-guide/ui-snowsight/workspaces-working#keyboard-shortcuts) · [Trial accounts](https://docs.snowflake.com/en/user-guide/admin-trial-account)
+
+### Find the study database
+
+Run the first three statements in Lab 01 and check that the third statement returns the `SNOWPRO_C03` row. Then use **Switch role** under your profile in the lower-left corner to select `SYSADMIN` for the **Databases** tab. Clear the explorer's search or filters if needed. The role at the top of a SQL file applies to that file, and the explorer uses the profile role. [Roles in Workspaces](https://docs.snowflake.com/en/user-guide/ui-snowsight/workspaces#roles-in-workspaces)
 
 | Lab | Run and check |
 | --- | --- |

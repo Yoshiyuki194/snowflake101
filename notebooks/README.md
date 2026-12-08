@@ -4,12 +4,12 @@ These five labs pick up where the starter SQL labs leave off. Each one gives you
 
 ## Run in Snowsight
 
-1. Use the database and X-Small warehouse from [Lab 01](../labs/01_setup.sql).
-2. Download a notebook using GitHub's **Download raw file** button. In Snowsight, open a private **Workspace**, choose **Upload Files**, and open the uploaded notebook. You can also open the file in a Git-backed Workspace on `main`.
-3. Connect to the notebook service, select `SNOWPRO_C03_WH` as the query warehouse, and use the role specified in the notebook. Run the cells top to bottom the first time. Then use the challenge to change an input and rerun the affected cells.
+1. In a Git-backed Snowsight Workspace, open **Changes → Pull** on `main`. You can also download a notebook using GitHub's **Download raw file** button and upload it to a private Workspace.
+2. Connect to the notebook service and select an existing X-Small query warehouse, such as `COMPUTE_WH`. Use `SYSADMIN` to set up a new study database or keep using the role that already owns it. The policy notebook lists its role separately.
+3. Run the cells top to bottom the first time. The setup cell checks for `SNOWPRO_C03`, creates it if needed, and selects the notebook's schema. If you see a database permission error, switch to the role that owns `SNOWPRO_C03` and rerun the setup cell. [Find the database in Snowsight](../labs/README.md#find-the-study-database)
 4. Keep the results you want. Use the final cleanup cell when you're done, then shut down the kernel and suspend the notebook service. Workspaces notebook services use a compute pool, and your SQL runs on the query warehouse.
 
-[Upload workspace files](https://docs.snowflake.com/en/user-guide/ui-snowsight/workspaces-working) · [Run notebooks](https://docs.snowflake.com/en/user-guide/ui-snowsight/notebooks-in-workspaces/notebooks-in-workspaces-edit-run)
+[Sync a Git workspace](https://docs.snowflake.com/en/user-guide/ui-snowsight/workspaces-git) · [Run notebooks](https://docs.snowflake.com/en/user-guide/ui-snowsight/notebooks-in-workspaces/notebooks-in-workspaces-edit-run)
 
 ## Pick a lab
 
@@ -21,4 +21,4 @@ These five labs pick up where the starter SQL labs leave off. Each one gives you
 | [04 · Validate row and column policies](04_policy_validation.ipynb) | 40 to 55 min | Simulate how different roles see the same table. Use the secure-view path if your trial lacks native policies. |
 | [05 · Restore selected rows](05_selective_recovery.ipynb) | 40 to 55 min | Recover deleted rows with Time Travel while preserving later legitimate edits. Check a secure aggregate against the repaired data. |
 
-Each notebook creates its own `SNOWPRO_C03.ADV_*` schema and generates its own data. The notebooks can be run independently after Lab 01. Keep personal or production data outside these schemas because the fixture cells recreate their lab tables.
+Each notebook creates its own `SNOWPRO_C03.ADV_*` schema and generates its own data. You can run the notebooks independently. Keep personal or production data outside these schemas because the fixture cells recreate their lab tables.
