@@ -10,6 +10,8 @@ On a normal day, spend 10 minutes recalling yesterday's material, 25 to 35 minut
 
 Start with the [15-question diagnostic](baseline.md) and [Lab 01](labs/01_setup.sql). Use the same small order dataset to practice loading, transformation, governance, tuning, and recovery. Your Student360 and governance notebooks are good references for the topics you've already tried.
 
+If you've finished the starter SQL, use the [advanced notebooks](notebooks/README.md) on December 8 (file replay), December 10 (CDC), December 11 (pruning), December 14 (selective recovery), and December 17 (governance). Keep the mock exam dates and checkpoint reviews.
+
 For mock practice, use Snowflake's **Core practice exam (COF-P03)** or fresh COF-C03 practice sets that match the current blueprint. The live exam has 100 multiple-choice and multiple-select questions in 115 minutes. Aim for 85% correct on two unseen timed sets, at least 75% in each domain across the two, and time left to revisit guesses. These are study targets. Snowflake reports the live exam on a scaled score. [Exam Details and study guide](https://learn.snowflake.com/en/certifications/snowpro-core-c03/?pdf_name=SnowProCoreStudyGuideC03) · [Official practice exam](https://learn.snowflake.com/en/certifications/snowpro-practice-exams/)
 
 ## Exam priorities
